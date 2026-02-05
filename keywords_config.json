@@ -1,0 +1,35 @@
+{
+  "keywords": [
+    {
+      "name": "Shared Tasks 2026",
+      "patterns": [
+        "Task",
+        "2026"
+      ],
+      "from": "",
+      "enabled": true,
+      "description": "Shared tasks in 2026"
+    },
+    {
+      "name": "Job Opportunities",
+      "patterns": [
+        "Job",
+        "Position",
+        "Opportunity"
+      ],
+      "from": "",
+      "enabled": true,
+      "description": "Job and research position announcements"
+    },
+    {
+      "name": "LINGUIST",
+      "patterns": [
+        "LINGUIST List",
+        "Daily Summary"
+      ],
+      "from": "linglite@listserv.linguistlist.org",
+      "enabled": true,
+      "description": "LINGUIST mailing list"
+    }
+  ]
+}
