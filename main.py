@@ -77,9 +77,9 @@ def run_daily_task():
 
             # send to Telegram
             if send_to_telegram(summary, keyword_name):
-                log_to_archive(keyword_name, True, summary[:500])
+                log_to_archive(keyword_name, True, summary)
             else:
-                log_to_archive(keyword_name, False, summary[:500],
+                log_to_archive(keyword_name, False, summary,
                                "Failed to send to Telegram")
 
         logger.info("\n" + "=" * 60)
