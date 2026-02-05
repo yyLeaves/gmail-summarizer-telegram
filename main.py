@@ -61,7 +61,7 @@ def run_daily_task():
         for email in emails:
             print(f"Processing email: {email['subject']}-date:{email['date']}")
             keyword_name = email.get('keyword', 'unknown')
-            logger.info(f"\Processing: {keyword_name}")
+            logger.info(f"Processing: {keyword_name}")
             logger.info(f"Subject: {email['subject']}")
 
             subject_name = f"{keyword_name} - {email['subject'][:50]}"  # For better Telegram display
